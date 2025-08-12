@@ -1,0 +1,76 @@
+.TshirtLine {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.TshirtLine::before,
+.TshirtLine::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: pink;
+}
+
+.TshirtLine h3 {
+  margin: 0;
+  padding: 0 1rem;
+  white-space: nowrap;
+}
+
+
+.cardHover {
+  transition: transform 0.3s ease;
+}
+.cardHover:hover {
+  transform: scale(1.03);
+}
+
+.frontBlur {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.cardHover:hover .frontBlur {
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 1;
+}
+.size-button {
+  font-weight: 500;
+  min-width: 40px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  outline: none;
+}
+
+.size-button:hover {
+  background-color: #7e0000;
+  color: white;
+  border: 1px solid #7e0000;
+}
+
+.size-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #ffcccc;
+}
+
+.iconHover {
+  transition: background-color 0.3s, color 0.3s;
+  color: black;
+  background-color: white;
+}
+
+.iconHover:hover {
+  background: #7e0000;
+  color: white;
+  cursor: pointer;
+}
+@media screen and (max-width: 500px) {
+.size-button {
+  min-width: 20px;
+   
+  }
+}

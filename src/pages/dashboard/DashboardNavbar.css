@@ -1,0 +1,9 @@
+.nav-icon {
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.nav-icon:hover {
+  transform: scale(1.4);
+  color: #ffffff;
+}
